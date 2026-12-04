@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://ets8w2xm3ta"]
+
+[ext_resource type="Script" uid="uid://doxqrxtumqc1n" path="res://Scripts/zone_kill.gd" id="1_hju8a"]
+
+[node name="zoneKill" type="Area2D" unique_id=1042437382]
+script = ExtResource("1_hju8a")
+
+[node name="Timer" type="Timer" parent="." unique_id=2047337205]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
